@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmic Cereal Catcher</title>
+    <link rel="stylesheet" href="cereal-catcher.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen">
+            <img src="../final/assets/cosmic-crunchies-logo.png" alt="Cosmic Crunchies" class="logo">
+            <h1>Cereal Catcher</h1>
+            <p>Catch the falling cereal pieces!</p>
+            <p class="instructions">Use <strong>← →</strong> arrow keys or <strong>A D</strong> to move</p>
+            <button id="start-button">Start Game</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="screen hidden">
+            <div class="game-header">
+                <div class="score">Score: <span id="score">0</span></div>
+                <div class="lives">Lives: <span id="lives">❤️❤️❤️</span></div>
+                <div class="level">Level: <span id="level">1</span></div>
+            </div>
+            <div id="game-area">
+                <div id="bowl"></div>
+                <!-- Cereal pieces will be added here by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="screen hidden">
+            <h1>Game Over!</h1>
+            <p>Final Score: <span id="final-score">0</span></p>
+            <p>Level Reached: <span id="final-level">1</span></p>
+            <img src="../final/assets/characters/space-cat.png" alt="Space Cat" class="game-over-character">
+            <button id="restart-button">Play Again</button>
+        </div>
+    </div>
+
+    <script src="cereal-catcher.js"></script>
+</body>
+</html>

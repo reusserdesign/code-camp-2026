@@ -69,3 +69,15 @@ main {
   font-weight: 700;
   font-family: sans-serif;
 }
+
+.game-button {
+  display: block;
+  margin-top: 1rem;
+  background: linear-gradient(135deg, #3fc1cc, #9b59b6);
+  color: white;
+}
+
+.game-button:hover {
+  background: linear-gradient(135deg, #5dd3dc, #b06cc8);
+  color: white;
+}
